@@ -93,3 +93,26 @@ This project was developed collaboratively by:
 **Built with ❤️ for the Amharic-speaking community**
 
 *First-ever AI system that understands and describes images in Amharic language*
+
+## 👥 Team Contributors
+
+This project was developed collaboratively by:
+- **Kalki767** - Project Lead & Architecture Design
+- **Poricf** - ML Engineering & Model Implementation  
+- **sanoy-si** - Data Engineering & Dataset Management
+- **Ezexkedir10** - Translation Pipeline & Amharic Expertise
+- **MubarakAd** - Training Pipeline & Optimization
+- **Ur1** - Evaluation, Documentation & Project Coordination
+
+## 🙏 Acknowledgments
+
+- **Flickr8k Dataset:** Original English captions and images
+- **Google Gemini:** High-quality Amharic translations ($0.31 total cost)
+- **Hugging Face:** Transformers library and pretrained models
+- **Kaggle:** Free GPU resources for training
+
+---
+
+**Built with ❤️ for the Amharic-speaking community**
+
+*First-ever AI system that understands and describes images in Amharic language*
